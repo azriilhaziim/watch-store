@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaschio Store MY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="home-link"><h1>KASCHIO MY</h1></a>
+        <div class="cart-icon" id="cart-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"><path
+                d="M2.25 2.25a.75.75 0 0 0 0 1.5h1.386c.17 0 .318.114.362.278l2.558 9.592a3.752 3.752 0 0 0-2.806 3.63c0 .414.336.75.75.75h15.75a.75.75 0 0 0 0-1.5H5.378A2.25 
+                2.25 0 0 1 7.5 15h11.218a.75.75 0 0 0 .674-.421 60.358 60.358 0 0 0 2.46-5.234.75.75 0 0 0-.674-.978H5.986l-.674-2.526A.75.75 0 0 0 4.636 2.25H2.25Z"/></svg>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="slideshow-container">
+            <div class="mySlides fade">
+                <div class="slide-content">
+                    <img src="images/watch1.avif" alt="Watch 1">
+                    <div class="slide-text-group">
+                    <h2>G-SHOCK x HIDDEN</h2>
+                    <p>G-SHOCK and HIDDEN NY, two iconic streetwear brands, have come together again to bring their 2nd limited edition installment.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mySlides fade">
+                <div class="slide-content">
+                    <img src="images/watch2.avif" alt="Watch 2">
+                    <div class="slide-text-group">
+                    <h2>G-SHOCK x J Balvin: The ‘Ma G’ is a First-of-Its-Kind Design</h2>
+                    <p>Growing up, J Balvin always gravitated to G-SHOCK, associating the watch with a warm sense of 
+                    empowerment, and has chosen it as his preferred accessory ever since he was younger.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mySlides fade">
+                <div class="slide-content">
+                    <img src="images/watch3.avif" alt="Watch 3">
+                    <div class="slide-text-group">
+                    <h2>Ed Sheeran For Hodinkee</h2>
+                    <p>The G-SHOCK Ref. 6900 - Subtract by Ed Sheeran is inspired by the album artwork for Sheeran’s 
+                    latest album, Subtract.</p>
+                    </div>
+                </div>
+            </div>
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </section>      
+        <section class="product-list" id="product-list"></section>
+    </main>
+
+        <div id="cart-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <div id="cart-content">
+                </div>
+            </div>
+        </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

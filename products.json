@@ -1,0 +1,46 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Classic Sport",
+            "image": "images/product1.jpg",
+            "price": 150,
+            "colors": ["Black", "Blue"]
+        },
+        {
+            "id": 2,
+            "name": "Classic Chronograph",
+            "image": "images/product2.jpg",
+            "price": 160,
+            "colors": ["Silver", "Red"]
+        },
+        {
+            "id": 3,
+            "name": "G-shock Black",
+            "image": "images/product3.jpg",
+            "price": 450,
+            "colors": ["Black", "Grey"]
+        },
+        {
+            "id": 4,
+            "name": "Elegant Gold",
+            "image": "images/product4.jpg",
+            "price": 300,
+            "colors": ["Gold"]
+        },
+        {
+            "id": 5,
+            "name": "Green",
+            "image": "images/product5.jpg",
+            "price": 330,
+            "colors": ["Silver", "Green"]  
+        },
+        {
+            "id": 6,
+            "name": "silverly G",
+            "image": "images/product6.jpg",
+            "price": 330,
+            "colors": ["Silver", "turqois"]
+        }
+    ]
+}
